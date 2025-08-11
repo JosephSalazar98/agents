@@ -1,0 +1,13 @@
+columns:
+  agent_id:
+    type: integer
+  name:
+    type: string
+  prompt:
+    type: text
+  description:
+    type: text
+    nullable: true
+timestamps: true
+relationship:
+  - Agent

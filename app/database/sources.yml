@@ -1,0 +1,20 @@
+columns:
+  agent_id:
+    type: integer
+  source_type:
+    type: string
+  source_id:
+    type: string
+    nullable: true
+  content:
+    type: text
+  metadata:
+    type: json
+    nullable: true
+  embedding:
+    type: json
+    nullable: true
+timestamps: true
+relationship:
+  - Agent
+  - JournalEntry

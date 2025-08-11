@@ -1,0 +1,42 @@
+columns:
+  id:
+    type: integer
+    primary: true
+  user_id:
+    type: integer
+  name:
+    type: string
+  persona:
+    type: text
+    nullable: true
+  x_client_id:
+    type: string
+    nullable: true
+  x_client_secret:
+    type: string
+    nullable: true
+  x_access_token:
+    type: string
+    nullable: true
+  x_refresh_token:
+    type: string
+    nullable: true
+  x_token_expires_at:
+    type: datetime
+    nullable: true
+  openai_api_key:
+    type: string
+    nullable: true
+  openai_project_id:
+    type: string
+    nullable: true
+  default_openai_model:
+    type: string
+    nullable: true
+  created_at:
+    type: datetime
+  updated_at:
+    type: datetime
+
+relationships:
+  - User

@@ -1,0 +1,16 @@
+columns:
+  agent_id:
+    type: integer
+  journal_entry_id:
+    type: integer
+    nullable: true
+  idea_text:
+    type: text
+  embedding:
+    type: json
+    nullable: true
+timestamps: true
+relationship:
+  - Agent
+  - JournalEntry
+  - Tweet

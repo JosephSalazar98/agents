@@ -1,0 +1,21 @@
+columns:
+  agent_id:
+    type: integer
+  idea_id:
+    type: integer
+    nullable: true
+  tweet_text:
+    type: text
+  status:
+    type: string
+    default: draft
+  tweet_x_id:
+    type: string
+    nullable: true
+  posted_at:
+    type: timestamp
+    nullable: true
+timestamps: true
+relationship:
+  - Agent
+  - Idea

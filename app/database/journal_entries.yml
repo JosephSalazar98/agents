@@ -1,0 +1,19 @@
+columns:
+  agent_id:
+    type: integer
+  source_id:
+    type: integer
+    nullable: true
+  entry_text:
+    type: text
+  tone:
+    type: string
+    nullable: true
+  embedding:
+    type: json
+    nullable: true
+timestamps: true
+relationship:
+  - Agent
+  - Source
+  - Idea
